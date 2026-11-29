@@ -10,7 +10,7 @@ _____
 
 ## What it demonstrates
 
-On Monday, a PM reviews recent NPS feedback grouped by recurring problem. For each group, Juno links to Webex conversations and Jira records, shows whether the issue is tracked, and suggests a source-linked ticket draft and reproduction steps when there’s no clear match. Unclear or conflicting comments stay flagged for the PM to review.
+On Monday, a PM reviews recent feedback signals from Slack and Notion alongside related Jira records for their product area. Juno groups related signals, links each finding to its source, shows whether an issue is already tracked, and suggests a source-backed Jira draft when there’s no clear match. It flags unclear or conflicting evidence for PM review and recommends next steps without changing priorities, creating or editing Jira issues, making commitments, or speaking on the PM’s behalf.
 
 _____
 
