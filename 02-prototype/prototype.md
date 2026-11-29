@@ -14,8 +14,8 @@ On Monday, a PM reviews recent feedback signals from Slack and Notion alongside 
 
 _____
 
-## Debrief -> already implemented
+## Debrief
 
-- **What worked:** Moving “Needs your review” to the top made the first step clearer. The category row shows what’s present and what’s empty, while expandable group cards keep the evidence available without putting it all upfront.
-- **What broke / felt like a toy:** The action and date controls only save in this browser; they don’t reply, delegate, escalate, or change Jira. The categories are illustrative, and three groups don’t show how the grid would scale.
-- **What I'd change next pass:** Test with a PM whether they can quickly choose what to do and by when. Validate the category rubric and action labels with them, then try the layout with more groups and real source evidence.
+- **What worked:** The expandable cards keep Slack, Notion, and Jira evidence available without putting it all upfront. The category overview shows which themes are present and which are empty. The “Needs your review” panel keeps unmatched and conflicting signals visible.
+- **What broke / felt like a toy:** The action and date controls only save choices in this browser; they don’t reply, delegate, escalate, or change Jira. The categories and source records are illustrative, and three groups don’t show how the layout would scale. On mobile, “Needs your review” appears below the group cards, so it may not feel like the first step.
+- **What I'd change next pass:** Test whether PMs can quickly choose what to do and by when. Validate the category rubric and action labels, test the review queue on mobile, then try the layout with more groups and real Slack, Notion, and Jira evidence.
